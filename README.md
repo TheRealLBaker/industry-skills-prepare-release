@@ -1,3 +1,5 @@
+This is a repository created during the course: https://southampton-rsg-training.github.io/industry-skills-agile-training/index.html
+
 ## Description
 
 This Python tool contains a small analysis pipeline for a [NASA dataset on Extravehicular Activity (EVA)](https://data.nasa.gov/Raw-Data/Extra-vehicular-Activity-EVA-US-and-Russia/9kcy-zwvn/data_preview).
